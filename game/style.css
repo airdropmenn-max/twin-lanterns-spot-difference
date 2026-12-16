@@ -1,0 +1,25 @@
+/* Twin Lanterns page shell: one centred canvas, deep indigo night around it. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; min-height: 100%; }
+body {
+  background: #0d0a24 radial-gradient(1200px 700px at 50% 18%, #2b2350 0%, #171233 55%, #0d0a24 100%);
+  font-family: Georgia, "Times New Roman", serif;
+  display: flex; align-items: center; justify-content: center;
+  min-height: 100vh; overflow: hidden;
+}
+#stage { position: relative; line-height: 0; }
+#game-canvas {
+  width: min(100vw, calc(100vh * 1.6));
+  height: auto;
+  border-radius: 18px;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, .55), 0 0 0 1px rgba(255, 214, 140, .25);
+  cursor: crosshair;
+  outline: none;
+  background: #1b1540;
+}
+#game-canvas:focus-visible { box-shadow: 0 24px 70px rgba(0,0,0,.55), 0 0 0 3px #ffd68c; }
+#fallback {
+  position: absolute; inset: auto 0 12px 0; text-align: center;
+  color: #ffe9bd; font-size: 15px; line-height: 1.4; margin: 0;
+  pointer-events: none; opacity: 0;
+}
